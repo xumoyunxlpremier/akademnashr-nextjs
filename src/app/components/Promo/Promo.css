@@ -1,5 +1,6 @@
 .promo {
-    padding: 120px 0 160px;
+    padding-top: 120px;
+    padding-bottom: 160px;
 }
 
 .promo-inner {
@@ -7,23 +8,21 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 40px;
     padding: 64px;
     border-radius: 12px;
     background-color: #252420;
     color: #fff;
-    overflow: hidden;
 }
 
 .promo-content {
-    max-width: 440px;
-    width: 100%;
+    width: 440px;
 }
 
 .promo-heading {
-    margin: 0 0 24px;
+    margin-top: 0;
+    margin-bottom: 24px;
     font-size: 40px;
-    line-height: 1.2;
+    line-height: 48px;
     font-family: var(--heading-font);
 }
 
@@ -32,7 +31,8 @@
 }
 
 .promo-text {
-    margin: 0 0 12px;
+    margin-top: 0;
+    margin-bottom: 12px;
 }
 
 .promo-text:last-child {
@@ -48,11 +48,9 @@
     right: 64px;
     bottom: 64px;
     width: 440px;
-    max-width: 100%;
-    height: auto;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
+    height: 440px;
     border-radius: 12px;
+    object-fit: cover;
 }
 
 @media (max-width: 1200px) {
@@ -90,7 +88,7 @@
     .promo-img {
         position: static;
         width: 360px;
-        margin-top: 40px;
+        margin-top: 0px;
     }
 }
 
