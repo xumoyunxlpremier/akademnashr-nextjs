@@ -53,74 +53,76 @@
     object-fit: cover;
 }
 
-@media (max-width: 1200px) {
-    .promo {
-        padding: 100px 0 140px;
-    }
 
-    .promo-heading {
-        font-size: 36px;
+@media (max-width: 1200px) {
+    .promo-inner {
+        padding: 48px;
     }
 
     .promo-img {
-        width: 380px;
-        right: 40px;
-        bottom: 40px;
+        width: 360px;
+        height: 360px;
+        right: 48px;
+        bottom: 48px;
     }
 }
 
 @media (max-width: 992px) {
     .promo {
-        padding: 80px 0 120px;
+        padding-top: 90px;
+        padding-bottom: 120px;
     }
 
     .promo-inner {
         flex-direction: column;
-        align-items: center;
-        text-align: center;
-        padding: 40px;
+        align-items: flex-start;
+        padding: 48px 40px;
     }
 
     .promo-content {
-        max-width: 600px;
+        width: 100%;
+        max-width: 560px;
     }
 
     .promo-img {
         position: static;
-        width: 360px;
-        margin-top: 0px;
+        margin-top: 48px;
+        width: 100%;
+        max-width: 420px;
+        height: auto;
     }
 }
 
-@media (max-width: 576px) {
+@media (max-width: 640px) {
     .promo {
-        padding: 64px 0 96px;
+        padding-top: 64px;
+        padding-bottom: 90px;
     }
 
     .promo-inner {
-        padding: 24px;
+        padding: 40px 28px;
+    }
+
+    .promo-heading {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .promo-img {
+        max-width: 320px;
+    }
+}
+
+@media (max-width: 420px) {
+    .promo-inner {
+        padding: 32px 20px;
     }
 
     .promo-heading {
         font-size: 28px;
     }
 
-    .promo-text {
-        font-size: 14px;
-    }
-
-    .promo-img {
-        width: 280px;
-        margin-top: 32px;
-    }
-}
-
-@media (max-width: 360px) {
-    .promo-heading {
-        font-size: 24px;
-    }
-
-    .promo-img {
-        width: 240px;
+    .promo-info-wrapper {
+        margin-bottom: 20px;
     }
 }
